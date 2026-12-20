@@ -81,4 +81,6 @@ The script generates separate SDK projects in `projects/` and writes the verifie
 
 **Free Garmin editions** · [Impulsion](https://norulab.com/garmin-watch-faces/impulsion/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/)
 
+[Find free and paid Garmin designs for your watch model](https://norulab.com/en/watch-faces/garmin-collection/#finder).
+
 **Wear OS 4+** · [Papier, a separate paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/)
