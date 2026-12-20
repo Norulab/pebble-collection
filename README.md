@@ -64,3 +64,9 @@ python3 build.py 1 6 14   # selected editions
 The script generates separate SDK projects in `projects/` and writes the verified PBWs into `dist/`. It verifies ZIP integrity, application UUID, manifests and binaries for aplite, basalt, chalk, diorite, emery, flint and gabbro. Check the release files against SHA256SUMS with `shasum -a 256 -c SHA256SUMS`. All 15 editions were installed and captured on the Pebble Time (basalt) emulator. Physical hardware testing is still pending. Please include model, firmware, edition and a photo when reporting a display issue.
 
 [Browse the 15 Pebble editions](https://norulab.com/en/watch-faces/#atelier-pebble) · [Commission a custom watch face](https://norulab.com/en/watch-faces/#watch-face-licensing) · [More watchfaces by Norulab](https://norulab.com/en/watch-faces/) · [MIT license](LICENSE)
+
+## Other watches
+
+**Free Garmin editions** · [Impulsion](https://norulab.com/garmin-watch-faces/impulsion/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/)
+
+**Wear OS 4+** · [Papier, a separate paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/)
