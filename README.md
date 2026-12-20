@@ -1,32 +1,32 @@
 # Norulab • Pebble Collection
 
-Fifteen small, standalone Pebble watchfaces. Choose one PBW from the table below. Each has a separate identifier and works offline. The designs are native C interpretations with original geometric artwork and a custom pixel alphabet. There is no JavaScript, companion server, advertising, tracking or network access.
+Fifteen small, standalone Pebble watchfaces. Choose a Pebble Appstore link below, or use the PBW file for manual installation. Each has a separate identifier and works offline. The designs are native C interpretations with original geometric artwork and a custom pixel alphabet. There is no JavaScript, companion server, advertising, tracking or network access.
 
 ![Pebble Time previews](preview.png)
 
 ## Install
 
-Download the PBW for your preferred face on your phone. Open the downloaded file with the Pebble app, confirm installation and choose it as your active face. If your companion app does not open PBW files, use its developer tools to install from file. This is a direct download release.
+Open a Pebble Appstore listing with your companion app to install. For manual installation, download the PBW for your preferred face on your phone. Open the downloaded file with the Pebble app, confirm installation and choose it as your active face. If your companion app does not open PBW files, use its developer tools to install from file. Published in the Pebble Appstore and mirrored here.
 
 Each digital display follows the system 12/24-hour preference. The watch redraws once per minute. At launch and on an accelerometer tap, each face runs a short transition and then stops. Monochrome editions use a simplified palette.
 
-| No. | PBW download | Design |
-| --- | --- | --- |
-| G1 | [Quai 08](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/quai-08.pbw) | Split station board with day of month |
-| G2 | [Semaine](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/semaine.pbw) | Weekly timeline, Monday to Sunday |
-| G3 | [En marge](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/en-marge.pbw) | Stacked hours and minutes, date on the left |
-| G4 | [Balise](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/balise.pbw) | Radar sweep with battery gauge |
-| G5 | [Plein jour](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/plein-jour.pbw) | Day and night ring, 24-hour rotation |
-| G6 | [Magnetique](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/magnetique.pbw) | Flip-dot display |
-| G7 | [Siq](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/siq.pbw) | Canyon, moving caravan and setting sun |
-| G8 | [Palmette](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/palmette.pbw) | Fan dial with two hands |
-| G9 | [Motel 59](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/motel-59.pbw) | Neon sign with stars |
-| G10 | [Echappee](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/echappee.pbw) | Slanted racing numbers |
-| G11 | [Eclisse](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/eclisse.pbw) | Bridge and balance wheel |
-| G12 | [Impulsion](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/impulsion.pbw) | Minute pulse on a waveform |
-| G13 | [Banquise](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/banquise.pbw) | Iceberg and diving orca |
-| G14 | [Bauhaus](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/bauhaus.pbw) | Central hours, minutes in the satellite |
-| G15 | [Ligne de fuite](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/ligne-de-fuite.pbw) | Sunset drive and tail lights |
+| No. | Pebble Appstore | Direct download | Design |
+| --- | --- | --- | --- |
+| G1 | [Quai 08](https://apps.repebble.com/79764cfdac024d43883c4d7a) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/quai-08.pbw) | Split station board with day of month |
+| G2 | [Semaine](https://apps.repebble.com/289b10a828d34eef818f0ef4) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/semaine.pbw) | Weekly timeline, Monday to Sunday |
+| G3 | [En marge](https://apps.repebble.com/bf22d8cd805b44cb9ec34695) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/en-marge.pbw) | Stacked hours and minutes, date on the left |
+| G4 | [Balise](https://apps.repebble.com/19ed9db7f8094131b96284eb) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/balise.pbw) | Radar sweep with battery gauge |
+| G5 | [Plein jour](https://apps.repebble.com/260af6f5a4bc4d8d895d23c8) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/plein-jour.pbw) | Day and night ring, 24-hour rotation |
+| G6 | [Magnetique](https://apps.repebble.com/cb4bd18ea88046edab35c026) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/magnetique.pbw) | Flip-dot display |
+| G7 | [Siq](https://apps.repebble.com/f2ab33a4588646e1821dad67) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/siq.pbw) | Canyon, moving caravan and setting sun |
+| G8 | [Palmette](https://apps.repebble.com/dbf5e105956e4e81914fbf75) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/palmette.pbw) | Fan dial with two hands |
+| G9 | [Motel 59](https://apps.repebble.com/87d94cb79a404f768ee6d434) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/motel-59.pbw) | Neon sign with stars |
+| G10 | [Echappee](https://apps.repebble.com/4b29f9269d7d400fb1eb5984) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/echappee.pbw) | Slanted racing numbers |
+| G11 | [Eclisse](https://apps.repebble.com/be9e6396b2cd476ab9b7090b) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/eclisse.pbw) | Bridge and balance wheel |
+| G12 | [Impulsion](https://apps.repebble.com/21c9a38f2fd94a1899f44384) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/impulsion.pbw) | Minute pulse on a waveform |
+| G13 | [Banquise](https://apps.repebble.com/158cde98dc86426d829914d7) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/banquise.pbw) | Iceberg and diving orca |
+| G14 | [Bauhaus](https://apps.repebble.com/46eebf5317a64f83ad148181) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/bauhaus.pbw) | Central hours, minutes in the satellite |
+| G15 | [Ligne de fuite](https://apps.repebble.com/5af3df6c45d944b78b409965) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/ligne-de-fuite.pbw) | Sunset drive and tail lights |
 
 ## Build and verification
 
