@@ -24,6 +24,12 @@ On Android 11 or later, [choose a PBW from the Norulab collection](https://norul
 
 [Français](https://norulab.com/fr/cadrans/#atelier-micropebble) · [Español](https://norulab.com/es/esferas/#atelier-micropebble) · [Català](https://norulab.com/ca/esferes/#atelier-micropebble)
 
+### Open a PBW with the original Pebble app on Android
+
+Already paired with Pebble 4.4.3? [Choose a PBW](https://norulab.com/en/watch-faces/#atelier-rebble-android), keep the `.pbw` extension and open it with [Sideload Helper by Rebble](https://f-droid.org/packages/io.rebble.charon/). In an Android 11 emulator, version 1.4 passed all 15 file URIs with read access to the Pebble app. The test stopped at the permission review, before any watch transfer.
+
+[Français](https://norulab.com/fr/cadrans/#atelier-rebble-android) · [Español](https://norulab.com/es/esferas/#atelier-rebble-android) · [Català](https://norulab.com/ca/esferes/#atelier-rebble-android)
+
 ### Install with Rockpool on Sailfish OS
 
 [Download a PBW from Norulab](https://norulab.com/en/watch-faces/#atelier-rockpool) on the phone. With a single Pebble paired and connected, choose **Developer tools → Install from file** in Rockpool 2.3.0. To browse instead, select **Core Devices** in **Settings → Appstore** and open **Watchfaces → Add New → All Watchfaces**. We verified the catalogue entries and the direct GitHub downloads. Bluetooth installation remains untested.
