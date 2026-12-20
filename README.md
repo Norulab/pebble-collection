@@ -28,6 +28,12 @@ On Android 11 or later, [choose a PBW from the Norulab collection](https://norul
 
 [Download a PBW from Norulab](https://norulab.com/en/watch-faces/#atelier-rockpool) on the phone. With a single Pebble paired and connected, choose **Developer tools → Install from file** in Rockpool 2.3.0. To browse instead, select **Core Devices** in **Settings → Appstore** and open **Watchfaces → Add New → All Watchfaces**. We verified the catalogue entries and the direct GitHub downloads. Bluetooth installation remains untested.
 
+### Open a PBW on Ubuntu Touch
+
+For Pebble Classic, Steel, Time, Time Steel, Time Round and Pebble 2, [choose a PBW](https://norulab.com/en/watch-faces/#atelier-rockwork) on Ubuntu Touch 20.04. In [RockWork 1.17](https://open-store.io/app/rockwork.mzanetti/), choose **Developer Tools → Install app or watchface from file**. This route excludes Time 2, 2 Duo and Round 2. We checked the program and resource files for all 15 faces. Import in RockWork and transfer to a physical watch remain untested.
+
+[Français](https://norulab.com/fr/cadrans/#atelier-rockwork) · [Español](https://norulab.com/es/esferas/#atelier-rockwork) · [Català](https://norulab.com/ca/esferes/#atelier-rockwork)
+
 ### Install a single watch face
 
 Open a Pebble Appstore listing with your companion app to install. For manual installation, download the PBW for your preferred face on your phone. Open the downloaded file with the Pebble app, confirm installation and choose it as your active face. If your companion app does not open PBW files, use its developer tools to install from file. Published in the Pebble Appstore and mirrored here.
