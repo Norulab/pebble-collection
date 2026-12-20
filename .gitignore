@@ -1,0 +1,8 @@
+projects/
+dist/
+build/
+*.pyc
+__pycache__/
+.lock-waf*
+package.json
+src/c/edition.h
