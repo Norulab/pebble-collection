@@ -24,6 +24,10 @@ On Android 11 or later, [choose a PBW from the Norulab collection](https://norul
 
 [Français](https://norulab.com/fr/cadrans/#atelier-micropebble) · [Español](https://norulab.com/es/esferas/#atelier-micropebble) · [Català](https://norulab.com/ca/esferes/#atelier-micropebble)
 
+### Install with Rockpool on Sailfish OS
+
+[Download a PBW from Norulab](https://norulab.com/en/watch-faces/#atelier-rockpool) on the phone. With a single Pebble paired and connected, choose **Developer tools → Install from file** in Rockpool 2.3.0. To browse instead, select **Core Devices** in **Settings → Appstore** and open **Watchfaces → Add New → All Watchfaces**. We verified the catalogue entries and the direct GitHub downloads. Bluetooth installation remains untested.
+
 ### Install a single watch face
 
 Open a Pebble Appstore listing with your companion app to install. For manual installation, download the PBW for your preferred face on your phone. Open the downloaded file with the Pebble app, confirm installation and choose it as your active face. If your companion app does not open PBW files, use its developer tools to install from file. Published in the Pebble Appstore and mirrored here.
