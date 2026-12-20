@@ -1,3 +1,5 @@
+<a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="56" height="56" alt="Norulab"></a>
+
 # Norulab • Pebble Collection
 
 Fifteen small, standalone Pebble watchfaces. Choose a Pebble Appstore link below, or use the PBW file for manual installation. Each has a separate identifier and works offline. The designs are native C interpretations with original geometric artwork and a custom pixel alphabet. There is no JavaScript, companion server, advertising, tracking or network access.
@@ -39,4 +41,4 @@ python3 build.py 1 6 14   # selected editions
 
 The script generates separate SDK projects in `projects/` and writes the verified PBWs into `dist/`. It verifies ZIP integrity, application UUID, manifests and binaries for aplite, basalt, chalk, diorite, emery, flint and gabbro. Check the release files against SHA256SUMS with `shasum -a 256 -c SHA256SUMS`. All 15 editions were installed and captured on the Pebble Time (basalt) emulator. Physical hardware testing is still pending. Please include model, firmware, edition and a photo when reporting a display issue.
 
-[More watchfaces by Norulab](https://norulab.com/en/watch-faces/) · [MIT license](LICENSE)
+[Browse the 15 Pebble editions](https://norulab.com/en/watch-faces/#atelier-pebble) · [Commission a custom watch face](https://norulab.com/en/watch-faces/#watch-face-licensing) · [More watchfaces by Norulab](https://norulab.com/en/watch-faces/) · [MIT license](LICENSE)
