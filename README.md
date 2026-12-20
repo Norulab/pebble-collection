@@ -18,6 +18,12 @@ On a computer? Scan this code with your phone to open the guide.
 
 [Français](https://norulab.com/fr/cadrans/#papier-source-pebble) · [Español](https://norulab.com/es/esferas/#papier-source-pebble) · [Català](https://norulab.com/ca/esferes/#papier-source-pebble)
 
+### Install with microPebble on Android
+
+On Android 11 or later, [choose a PBW from the Norulab collection](https://norulab.com/en/watch-faces/#atelier-micropebble). In microPebble 1.10.0, go to **Watchapps → + → Install from PBW** and select it from Downloads. The import library read the program and resources of all 15 faces for all seven Pebble targets. Bluetooth transfer to a physical watch remains untested.
+
+[Français](https://norulab.com/fr/cadrans/#atelier-micropebble) · [Español](https://norulab.com/es/esferas/#atelier-micropebble) · [Català](https://norulab.com/ca/esferes/#atelier-micropebble)
+
 ### Install a single watch face
 
 Open a Pebble Appstore listing with your companion app to install. For manual installation, download the PBW for your preferred face on your phone. Open the downloaded file with the Pebble app, confirm installation and choose it as your active face. If your companion app does not open PBW files, use its developer tools to install from file. Published in the Pebble Appstore and mirrored here.
