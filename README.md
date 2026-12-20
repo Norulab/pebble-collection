@@ -8,6 +8,18 @@ Fifteen small, standalone Pebble watchfaces. Choose a Pebble Appstore link below
 
 ## Install
 
+### Browse all 16 faces in the Pebble app
+
+On iPhone or Android, [open the Norulab guide](https://norulab.com/en/watch-faces/#papier-source-pebble), tap **Add the Norulab source** and confirm in Pebble. Under watchfaces, open **Norulab** and choose one of the 15 designs below or [Papier](https://github.com/Norulab/pebble-papier). Adding the source lets you browse the collection before installing individual faces.
+
+On a computer? Scan this code with your phone to open the guide.
+
+<a href="https://norulab.com/en/watch-faces/#papier-source-pebble"><img src="norulab-pebble-guide.svg" width="180" height="180" alt="Scan to open the Norulab Pebble setup guide"></a>
+
+[Français](https://norulab.com/fr/cadrans/#papier-source-pebble) · [Español](https://norulab.com/es/esferas/#papier-source-pebble) · [Català](https://norulab.com/ca/esferes/#papier-source-pebble)
+
+### Install a single watch face
+
 Open a Pebble Appstore listing with your companion app to install. For manual installation, download the PBW for your preferred face on your phone. Open the downloaded file with the Pebble app, confirm installation and choose it as your active face. If your companion app does not open PBW files, use its developer tools to install from file. Published in the Pebble Appstore and mirrored here.
 
 Each digital display follows the system 12/24-hour preference. The watch redraws once per minute. At launch and on an accelerometer tap, each face runs a short transition and then stops. Monochrome editions use a simplified palette.
