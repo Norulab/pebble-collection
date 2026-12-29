@@ -20,6 +20,14 @@ On a computer? Scan this code with your phone to open the guide.
 
 [Français](https://norulab.com/fr/cadrans/#papier-source-pebble) · [Español](https://norulab.com/es/esferas/#papier-source-pebble) · [Català](https://norulab.com/ca/esferes/#papier-source-pebble)
 
+### Schedule a rotation with Shapeshifter
+
+[Shapeshifter by Toaster](https://apps.repebble.com/shapeshifter-automations-watchface-switcher_879f5c50dc454981ba723065) is a separate watchface and plugin for the Pebble app. Use Pebble app 2.0 or later and a supported watch. The original Pebble and Pebble Steel are excluded.
+
+Install the faces you want first. In Shapeshifter, add each face by pasting its Pebble store link. For a weekday rotation, try [Semaine](https://apps.repebble.com/289b10a828d34eef818f0ef4) at 07:00, [Quai 08](https://apps.repebble.com/79764cfdac024d43883c4d7a) at 17:00 and [Papier](https://apps.repebble.com/88b952f496c0410ea3f84a84) at 21:00. Choose the days and times in the schedule. The links below work as individual references too. For a sideloaded face, use the matching UUID instead of the store link.
+
+The example uses a time schedule only. Norulab verified the store links and identifiers, with physical switching still to be tested.
+
 ### Install with microPebble on Android
 
 On Android 11 or later, [choose a PBW from the Norulab collection](https://norulab.com/en/watch-faces/#atelier-micropebble). In microPebble 1.10.0, go to **Watchapps → + → Install from PBW** and select it from Downloads. The import library read the program and resources of all 15 faces for all seven Pebble targets. Bluetooth transfer to a physical watch remains untested.
