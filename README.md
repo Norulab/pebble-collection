@@ -93,7 +93,11 @@ The script generates separate SDK projects in `projects/` and writes the verifie
 
 [Compare ten paid Garmin designs](https://norulab.com/en/watch-faces/#atelier-garmin) with previews and prices for France and Spain. The Pebble downloads above are free.
 
-**Free Garmin editions** · [Impulsion](https://norulab.com/garmin-watch-faces/impulsion/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/)
+**Free Garmin editions**
+
+- [Quai 08](https://norulab.com/en/watch-faces/garmin-collection/quai-08/) · [Semaine](https://norulab.com/en/watch-faces/garmin-collection/semaine/) · [En marge](https://norulab.com/en/watch-faces/garmin-collection/en-marge/) · [Balise](https://norulab.com/en/watch-faces/garmin-collection/balise/) · [Plein jour](https://norulab.com/en/watch-faces/garmin-collection/plein-jour/)
+- [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Siq](https://norulab.com/garmin-watch-faces/siq/) · [Palmette](https://norulab.com/garmin-watch-faces/palmette/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/) · [Échappée](https://norulab.com/garmin-watch-faces/echappee/)
+- [Éclisse](https://norulab.com/garmin-watch-faces/eclisse/) · [Impulsion](https://norulab.com/garmin-watch-faces/impulsion/) · [Banquise](https://norulab.com/garmin-watch-faces/banquise/) · [Bauhaus](https://norulab.com/garmin-watch-faces/bauhaus/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)
 
 [Find free and paid Garmin designs for your watch model](https://norulab.com/en/watch-faces/garmin-collection/#finder).
 
