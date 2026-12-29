@@ -64,6 +64,18 @@ Each digital display follows the system 12/24-hour preference. The watch redraws
 | G14 | [Bauhaus](https://apps.repebble.com/46eebf5317a64f83ad148181) · [Preview](https://repebblesearch.com/apps/46eebf5317a64f83ad148181) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/bauhaus.pbw) | Central hours, minutes in the satellite | [Guide](https://norulab.com/en/watch-faces/#pebble-bauhaus) |
 | G15 | [Ligne de fuite](https://apps.repebble.com/5af3df6c45d944b78b409965) · [Preview](https://repebblesearch.com/apps/5af3df6c45d944b78b409965) | [PBW](https://github.com/Norulab/pebble-collection/releases/download/v1.0.0/ligne-de-fuite.pbw) | Sunset drive and tail lights | [Guide](https://norulab.com/en/watch-faces/#pebble-ligne-de-fuite) |
 
+### Remix one face in CloudPebble
+
+The store's Remix link opens the whole repository. To import a single project, use [CloudPebble's ZIP import](https://developer.repebble.com/sdk/cloud/) with the generated project folder. For Bauhaus, run the following from the repository root with the Pebble SDK installed.
+
+```sh
+python3 build.py 14
+cp LICENSE projects/bauhaus/
+(cd projects/bauhaus && python3 -m zipfile -c ../../bauhaus.zip package.json wscript src LICENSE)
+```
+
+In CloudPebble choose **Import → Upload Zip** and select the archive. For a different design, use the number in the table above and substitute its folder name. The project keeps the published UUID. Use the emulator for testing. Local builds passed for all seven profiles. The web import is still unverified.
+
 ## Build and verification
 
 With Python 3.11, pebble-tool 5.3.0 and Pebble SDK 4.44 installed, run:
