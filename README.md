@@ -2,6 +2,8 @@
 
 # Norulab • Pebble Collection
 
+[![As seen on Open Source Alternatives](https://www.opensourcealternatives.to/badge-osa.svg)](https://www.opensourcealternatives.to)
+
 Fifteen small, standalone Pebble watchfaces. Choose a Pebble Appstore link below, or use the PBW file for manual installation. Each has a separate identifier and works offline. The designs are native C interpretations with original geometric artwork and a custom pixel alphabet. There is no JavaScript, companion server, advertising, tracking or network access.
 
 ![Pebble Time previews](preview.png)
